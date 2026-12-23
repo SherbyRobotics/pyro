@@ -5,7 +5,7 @@ with open("README.md", "r") as fh:
 
 setuptools.setup(
     name="pyro",
-    version="2.2",
+    version="3.2",
     author="Alexandre Girard",
     author_email="alx87grd@gmail.com",
     description=("object-based toolbox for robot dynamic simulation, analysis, "

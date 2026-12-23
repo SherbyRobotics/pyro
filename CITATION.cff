@@ -7,6 +7,7 @@ authors:
     given-names: Alexandre
     affiliation: "Université de Sherbrooke"
     orcid: "https://orcid.org/0000-0002-4652-0613"
+  - name: "pyro contributors"
 abstract: >-
   Pyro is a Python toolbox for the simulation, analysis, control and planning of robots and
   other dynamic systems. It is a hierarchy of dynamic system classes, from general nonlinear

@@ -227,6 +227,14 @@ In spyder IDE, you cand also change the graphics backend in the menu at python/P
 - Bode plot
 - Reachability
 
+# Contributors #
+
+Author: Alexandre Girard, Université de Sherbrooke.
+
+Contributors to the code and the examples: Francis Thérien, Pierre Caillouette, Charles Khazoom, Amélie Frappier, William Therrien, Gabriel Cabana, Edouard Choinière, Ian Lalonde, Louis P. Lebel, Gabriel Lauzier and Bruno-Pier Busque.
+
+To cite pyro, use the metadata of [CITATION.cff](CITATION.cff).
+
 <!---
 ## Development ##
 

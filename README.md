@@ -1,5 +1,10 @@
 # Pyro 
 
+> [!IMPORTANT]
+> **Pyro is archived. Version 3.2 is its last release, and development continues in [minilink](https://github.com/alx87grd/minilink).**
+> Minilink is a Python toolbox for dynamical systems, control, optimization and learning, with block diagrams and an optional JAX backend. It has an equivalent for most of pyro's systems, controllers and planners. Its API is different: code written for pyro must be adapted.
+> Install it with `pip install minilink`, then see its [tutorials](https://github.com/alx87grd/minilink/tree/main/tutorials).
+
 An object-based toolbox for robot dynamic simulation, analysis, control and planning. 
 
 ### A collection of dynamic systems:

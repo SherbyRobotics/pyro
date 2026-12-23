@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "To cite pyro, use the metadata of this file."
+type: software
+title: "pyro: an object-based toolbox for robot dynamic simulation, analysis, control and planning"
+authors:
+  - family-names: Girard
+    given-names: Alexandre
+    affiliation: "Université de Sherbrooke"
+    orcid: "https://orcid.org/0000-0002-4652-0613"
+abstract: >-
+  Pyro is a Python toolbox for the simulation, analysis, control and planning of robots and
+  other dynamic systems. It is a hierarchy of dynamic system classes, from general nonlinear
+  differential equations to linear state-space models, mechanical systems and robot
+  manipulators. It includes phase-plane, modal and frequency-response analysis, PID, LQR,
+  computed-torque and sliding-mode controllers, rapidly-exploring random trees, direct
+  collocation and dynamic programming.
+license: MIT
+repository-code: "https://github.com/SherbyRobotics/pyro"
+repository-artifact: "https://pypi.org/project/pyro-udes/"
+keywords:
+  - robotics
+  - simulation
+  - control systems
+  - dynamical systems
+  - robot manipulators
+  - trajectory planning
+  - dynamic programming

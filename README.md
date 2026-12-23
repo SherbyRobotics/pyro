@@ -1,5 +1,7 @@
 # Pyro 
 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25578470-blue)](https://doi.org/10.5281/zenodo.25578470)
+
 > [!IMPORTANT]
 > **Pyro is archived. Version 3.2 is its last release, and development continues in [minilink](https://github.com/alx87grd/minilink).**
 > Minilink is a Python toolbox for dynamical systems, control, optimization and learning, with block diagrams and an optional JAX backend. It has an equivalent for most of pyro's systems, controllers and planners. Its API is different: code written for pyro must be adapted.

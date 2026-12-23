@@ -11,6 +11,7 @@ import matplotlib.pyplot as plt
 
 import time
 
+from scipy.integrate import trapezoid
 from scipy.optimize import minimize
 
 from pyro.analysis import simulation
@@ -283,7 +284,7 @@ class DirectCollocationTrajectoryOptimisation( plan.Planner ):
             
             dJ = self.cost_function.g( x , u , t )
             
-            J  = np.trapz( dJ , t )
+            J  = trapezoid( dJ , t )
             
         else:
             

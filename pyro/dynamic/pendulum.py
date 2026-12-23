@@ -70,8 +70,8 @@ class SinglePendulum( mechanical.MechanicalSystem ):
     def trig(self, q ):
         """ Compute cos and sin """
         
-        c1  = np.cos( q )
-        s1  = np.sin( q )
+        c1  = np.cos( q[0] )
+        s1  = np.sin( q[0] )
 
         return [c1,s1]
     

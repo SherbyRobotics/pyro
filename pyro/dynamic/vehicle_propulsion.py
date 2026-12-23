@@ -147,7 +147,7 @@ class LongitudinalFrontWheelDriveCarWithWheelSlipInput( system.ContinuousDynamic
         
         ###################
         
-        slip = u
+        slip = u[0]
         v    = x[1]
         
         # compute ratio of horizontal/vertical force
@@ -196,7 +196,7 @@ class LongitudinalFrontWheelDriveCarWithWheelSlipInput( system.ContinuousDynamic
         
         # Normal Forces Negatives?
         
-        slip = u
+        slip = u[0]
         v    = x[1]
         
         # compute ratio of horizontal/vertical force
@@ -458,7 +458,7 @@ class LongitudinalFrontWheelDriveCarWithTorqueInput( LongitudinalFrontWheelDrive
         
         ###################
         
-        torque = u
+        torque = u[0]
         v      = x[1]
         w      = x[2]
         
